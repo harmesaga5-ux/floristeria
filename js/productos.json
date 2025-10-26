@@ -1,0 +1,182 @@
+[
+    {
+        "id": "Coronas-01",
+        "titulo": "Coronas 01",
+        "imagen": "./img/Coronas/01.jpeg",
+        "categoria": {
+            "nombre": "Coronas",
+            "id": "Coronas"
+        },
+        "precio": 80000
+    },
+    {
+        "id": "Coronas-02",
+        "titulo": "Coronas 02",
+        "imagen": "./img/Coronas/02.jpg",
+        "categoria": {
+            "nombre": "Coronas",
+            "id": "Coronas"
+        },
+        "precio": 90000
+    },
+    {
+        "id": "Coronas-03",
+        "titulo": "Coronas 03",
+        "imagen": "./img/Coronas/03.jpeg",
+        "categoria": {
+            "nombre": "Coronas",
+            "id": "Coronas"
+        },
+        "precio": 100000
+    },
+    {
+        "id": "Coronas-04",
+        "titulo": "Coronas 04",
+        "imagen": "./img/Coronas/04.png",
+        "categoria": {
+            "nombre": "Coronas",
+            "id": "Coronas"
+        },
+        "precio": 300000
+    },
+    {
+        "id": "Coronas-05",
+        "titulo": "Coronas 05",
+        "imagen": "./img/Coronas/05.png",
+        "categoria": {
+            "nombre": "Coronas",
+            "id": "Coronas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "Ramos-01",
+        "titulo": "Ramos 01",
+        "imagen": "./img/Ramos/01.png",
+        "categoria": {
+            "nombre": "Ramos",
+            "id": "Ramos"
+        },
+        "precio": 200000
+    },
+    {
+        "id": "Ramos-02",
+        "titulo": "Ramos 02",
+        "imagen": "./img/Ramos/02.png",
+        "categoria": {
+            "nombre": "Ramos",
+            "id": "Ramos"
+        },
+        "precio": 500000
+    },
+    {
+        "id": "Ramos-03",
+        "titulo": "Ramos 03",
+        "imagen": "./img/Ramos/03.png",
+        "categoria": {
+            "nombre": "Ramos",
+            "id": "Ramos"
+        },
+        "precio": 600000
+    },
+    {
+        "id": "Ramos-04",
+        "titulo": "Ramos 04",
+        "imagen": "./img/Ramos/04.png",
+        "categoria": {
+            "nombre": "Ramos",
+            "id": "Ramos"
+        },
+        "precio": 100000
+    },
+    {
+        "id": "Ramos-05",
+        "titulo": "Ramos 05",
+        "imagen": "./img/Ramos/05.png",
+        "categoria": {
+            "nombre": "Ramos",
+            "id": "Ramos"
+        },
+        "precio": 400000
+    },
+    {
+        "id": "Materas-01",
+        "titulo": "Materas 01",
+        "imagen": "./img/Materas/01.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 300000
+    },
+    {
+        "id": "Materas-02",
+        "titulo": "Materas 02",
+        "imagen": "./img/Materas/02.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 3000000
+    },
+    {
+        "id": "Materas-03",
+        "titulo": "Materas 03",
+        "imagen": "./img/Materas/03.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 40000
+    },
+    {
+        "id": "Materas-04",
+        "titulo": "Materas 04",
+        "imagen": "./img/Materas/04.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 230000
+    },
+    {
+        "id": "Materas-05",
+        "titulo": "Materas 05",
+        "imagen": "./img/Materas/05.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 50000
+    },
+    {
+        "id": "Materas-06",
+        "titulo": "Materas 06",
+        "imagen": "./img/Materas/06.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 600000
+    },
+    {
+        "id": "Materas-07",
+        "titulo": "Materas 07",
+        "imagen": "./img/Materas/07.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 700000
+    },
+    {
+        "id": "Materas-08",
+        "titulo": "Materas 08",
+        "imagen": "./img/Materas/08.png",
+        "categoria": {
+            "nombre": "Materas",
+            "id": "Materas"
+        },
+        "precio": 300000
+    }
+]
